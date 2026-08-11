@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Rotinda 👋
 
-<!--
-**ppennelope/ppennelope** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student | Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student interested in software development, artificial intelligence, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focusing on Python and Artificial Intelligence while building practical software projects.
+
+## 🚀 About Me
+
+- 🎓 Computer Engineering student
+- 🤖 Currently focusing on Artificial Intelligence and Python
+- ⛓️ Experience with Solana, Rust and Anchor
+- 💻 Interested in software and backend development
+- 🧠 Always learning and building new projects
+
+## 🛠️ Technologies
+
+**Languages**
+
+Python • JavaScript • TypeScript • Rust
+
+**Technologies**
+
+Solana • Anchor • Node.js • Git • GitHub
+
+## 📌 Featured Project
+
+### Solana Banking App
+
+A decentralized banking application built on the Solana blockchain using Rust, Anchor Framework and JavaScript.
+
+🔗 https://github.com/ppennelope/solana-banking-app
+
+## 🎯 Current Focus
+
+Artificial Intelligence  
+Python  
+Machine Learning  
+Software Development
+
+---
+
+⭐ Thanks for visiting my profile!
